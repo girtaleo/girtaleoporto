@@ -1,42 +1,65 @@
-/* font inter */
-@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,100..900&display=swap");
 
 body {
   background-color: #0a121d;
-  font-family: "Inter", sans-serif;
   color: white;
+  font-family: "Inter", sans-serif;
+  overflow-x: hidden;
 }
-nav {
+
+nav,
+.judul {
   background-color: #0a121d;
 }
 
+.navbar {
+  min-height: 72px;
+  padding: 0.75rem 0;
+  backdrop-filter: blur(12px);
+}
+
+.navbar-brand img {
+  display: block;
+  max-height: 46px;
+  width: auto;
+}
+
 .data-hero {
-  font-family: "Inter", sans-serif;
   display: flex;
   justify-content: space-between;
 }
 
-.nav {
-  background-color: #0a121d;
+.hero-visual {
+  display: flex;
 }
 
 .name-hero {
-  font-weight: 900;
-  font-size: 70px;
   color: #2f88f3;
+  font-size: 70px;
+  font-weight: 900;
 }
 
-.infor {
+.social-links {
   display: flex;
-  justify-content: start;
-  flex-direction: row;
+  justify-content: flex-start;
   gap: 2rem;
+  margin-top: 2rem;
   font-size: 35px;
 }
 
+.social-links a:link,
+.social-links a:visited {
+  color: white;
+  text-decoration: none;
+}
+
+.social-links a:hover {
+  color: rgb(174, 174, 174);
+}
+
 .role {
-  font-weight: 600;
   font-size: 40px;
+  font-weight: 600;
 }
 
 .note-hero {
@@ -49,26 +72,70 @@ nav {
   margin-right: 30px;
 }
 
-.infor a:link,
-.infor a:visited {
-  color: white;
-  text-decoration: none;
-}
-
-.infor a:hover {
-  color: rgb(174, 174, 174);
-  text-decoration: none;
-}
-
 .judul {
-  background-color: #0a121d;
-  font-family: "Inter", sans-serif;
-  color: white;
   font-weight: 800;
 }
 
 .garis-judul {
   border-bottom: solid 3px #1580fd;
+}
+
+.about-section {
+  padding-top: 8rem;
+}
+
+.skills-section {
+  padding-top: 2rem;
+  padding-bottom: 5rem;
+}
+
+.skills-section h5 {
+  margin: 1.5rem 0;
+}
+
+.projects-section {
+  padding: 2rem 0 5rem;
+}
+
+.projects-section h5 {
+  margin: 1.5rem 0;
+}
+
+.project-card {
+  max-width: 600px;
+  overflow: hidden;
+  border: 1px solid #1e2c3e;
+  border-radius: 12px;
+  background-color: #142130;
+}
+
+.project-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.project-link > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.project-info {
+  padding: 1.25rem;
+}
+
+.project-info h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.project-info p {
+  color: #c4ccd6;
+}
+
+.project-link:hover .btn {
+  background-color: #0b5ed7;
 }
 
 .tekno {
@@ -78,11 +145,11 @@ nav {
 }
 
 .box {
-  background-color: #142130;
   width: 100px;
-  height: 100px;
-  border-radius: 2px;
+  min-height: 100px;
   border: solid 1px #1e2c3e;
+  border-radius: 2px;
+  background-color: #142130;
 }
 
 .box img {
@@ -92,4 +159,155 @@ nav {
 
 .box p {
   text-align: center;
+}
+
+@media (max-width: 767.98px) {
+  .navbar {
+    min-height: 64px;
+  }
+
+  .navbar-collapse {
+    margin-top: 0.75rem;
+    padding: 0.75rem 1rem;
+    border: 1px solid #1e2c3e;
+    border-radius: 12px;
+    background-color: #0a121d;
+  }
+
+  .navbar-nav {
+    gap: 0.25rem !important;
+  }
+
+  .navbar-nav .nav-link {
+    padding: 0.65rem 0;
+  }
+
+  .data-hero {
+    flex-direction: column;
+  }
+
+  .note-hero {
+    padding-top: 7.5rem;
+  }
+
+  .role {
+    font-size: clamp(1.75rem, 8vw, 2.5rem);
+  }
+
+  .name-hero {
+    font-size: clamp(2.5rem, 11vw, 4.375rem);
+    line-height: 1.05;
+  }
+
+  .bio {
+    max-width: 34rem;
+  }
+
+  .bio br {
+    display: none;
+  }
+
+  .note-hero .btn {
+    min-height: 46px;
+    margin-bottom: 0.75rem;
+  }
+
+  .img-data img {
+    height: auto;
+    max-width: 100%;
+    margin: 1.5rem auto 0;
+  }
+
+  .hero-visual,
+  .img-data {
+    width: 100%;
+  }
+
+  .about-section {
+    padding-top: 3.5rem;
+  }
+
+  .bora {
+    display: flex;
+    justify-content: center;
+  }
+
+  .bora img {
+    width: min(100%, 420px);
+  }
+
+  .judul {
+    font-size: clamp(1.75rem, 8vw, 2.25rem);
+  }
+
+  .skills-section {
+    padding-top: 3rem;
+    padding-bottom: 3.5rem;
+  }
+
+  .projects-section {
+    padding: 1rem 0 3.5rem;
+  }
+
+  .tekno {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .box {
+    width: 100%;
+    min-height: 112px;
+    padding: 0.75rem;
+  }
+
+  .box img {
+    max-width: 62px;
+    max-height: 62px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .container {
+    padding-right: 1.25rem;
+    padding-left: 1.25rem;
+  }
+
+  .navbar-brand img {
+    max-height: 40px;
+  }
+
+  .note-hero {
+    padding-top: 6.5rem;
+  }
+
+  .name-hero {
+    font-size: clamp(2.25rem, 12vw, 3.25rem);
+  }
+
+  .note-hero .btn {
+    width: 100%;
+  }
+
+  .social-links {
+    justify-content: center;
+    gap: clamp(1.25rem, 8vw, 2rem);
+    margin-top: 1.5rem;
+  }
+
+  .img-data img {
+    margin-top: 1.25rem;
+  }
+
+  .about-section .row {
+    font-size: 1rem !important;
+  }
+
+  .about-section .btn {
+    width: 100%;
+  }
+
+  .skills-section h5 {
+    line-height: 1.5;
+  }
 }
